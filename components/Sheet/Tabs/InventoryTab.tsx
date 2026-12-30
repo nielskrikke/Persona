@@ -245,7 +245,7 @@ const InventoryTab: React.FC<InventoryTabProps> = ({
                         <div className="flex flex-col justify-center border-l border-gray-700/50 pl-0 lg:pl-6 pt-4 lg:pt-0">
                             <div className="flex justify-between text-[9px] font-bold text-gray-600 uppercase mb-1">
                                 <span className="tracking-wide">Encumbrance</span>
-                                <span className={currentWeight > maxWeight ? 'text-red-400/70' : 'text-gray-500'}>{currentWeight} / {maxWeight} lb</span>
+                                <span className={currentWeight > maxWeight ? 'text-red-400/70' : 'text-gray-500'}>{Number(currentWeight).toFixed(1)} / {maxWeight} lb</span>
                             </div>
                             <div className="w-full bg-gray-800/60 h-1 rounded-full overflow-hidden">
                                 <div 
